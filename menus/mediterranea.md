@@ -18,3 +18,5 @@ se caracteriza por el uso de ingredientes frescos y naturales, con un énfasis e
 -vino
 -cocteles
 
+##Consejos
+Es importante consumir con moderación alimentos procesados, grasas saturadas y azúcares añadidos, así como limitar el consumo de alcohol a cantidades moderadas (una copa al día para mujeres, dos para hombres) y priorizar el agua como bebida principal. 
