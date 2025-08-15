@@ -12,3 +12,9 @@ La gastronomía mexicana es rica y variada, caracterizada por el uso de ingredie
 -enchiladas 
 -chilaquiles  
 -guacamole
+
+##Bebidas
+-tequila
+-mezcal
+-atole
+-tepache
