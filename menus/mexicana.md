@@ -1,1 +1,4 @@
 Menu de comida mexicana
+
+##Descripcion
+La gastronomía mexicana es rica y variada, caracterizada por el uso de ingredientes como maíz, chiles, frijoles y aguacate, y por su diversidad regional, con platos que van desde los moles de Oaxaca hasta los cortes de carne asada de Sonora.
