@@ -18,3 +18,6 @@ La gastronomía mexicana es rica y variada, caracterizada por el uso de ingredie
 -mezcal
 -atole
 -tepache
+
+##Consejos
+prestar atención a la higiene de los lugares donde se consume comida callejera y evitar alimentos crudos en lugares no confiables.
