@@ -12,3 +12,9 @@ se caracteriza por el uso de ingredientes frescos y naturales, con un énfasis e
 -Paella valenciana tradicional
 -Sopa minestrone
 -Crema de verduras
+
+##Bebidas
+-agua
+-vino
+-cocteles
+
