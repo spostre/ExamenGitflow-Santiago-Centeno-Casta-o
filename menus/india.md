@@ -8,3 +8,9 @@ La comida india se caracteriza por su riqueza en sabores, aromas y colores, resu
 -el pollo tandoori (pollo marinado y asado en un horno tandoor) 
 -el palak paneer (un curry de espinacas con queso indio)  
 -el dal (un guiso de lentejas).
+
+##Bebidas
+-el Lassi, un batido de yogur que puede ser dulce o salado 
+-el Chai, un té especiado con leche. 
+-También son comunes el Nimbu Pani, una limonada con especias 
+-el Sharbat, una bebida refrescante a base de jarabes de frutas. 
