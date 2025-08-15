@@ -7,3 +7,8 @@ En este tipo de cocina solo se ven recetas que incluyen carnes de cualquier tipo
 -Hamburguesa
 -Perro caliente
 -Costillas
+
+##Bebidas
+-Vino
+-Limonada
+-Masato
