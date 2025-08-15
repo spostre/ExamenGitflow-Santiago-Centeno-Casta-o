@@ -10,3 +10,8 @@ La gastronomía japonesa se caracteriza por su sencillez, elegancia y uso de ing
 -el udon 
 -el soba  
 -el okonomiyaki
+
+##Bebidas
+-Sake
+-Shoshu
+-Umeshu
