@@ -17,3 +17,7 @@ La comida china es diversa y rica, conocida por su equilibrio de sabores, uso de
 -té de jazmín 
 -oolong 
 -vino blanco seco como Chardonnay
+
+
+##Consejo
+Para disfrutar de la comida china de manera segura y saludable, es importante tener en cuenta algunas precauciones. Se recomienda controlar las porciones, especialmente de carbohidratos, reducir el sodio, optar por proteínas magras y aumentar el consumo de verduras.
