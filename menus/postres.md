@@ -15,3 +15,5 @@ Un postre es un plato dulce o salado que se sirve al final de una comida, aunque
 -aromatica
 -cafe
 
+##Consejos
+almacenamiento adecuado para evitar la humedad, cambios bruscos de temperatura y la contaminación cruzada, además de considerar el tiempo de conservación según los ingredientes. 
