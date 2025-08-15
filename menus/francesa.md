@@ -12,3 +12,10 @@ La gastronomía francesa se caracteriza por su sofisticación, refinamiento y un
 -el Croque Monsieur 
 -el Quiche Lorraine 
 -y el Crème brûlée.
+
+##Bebidas
+-agua
+-cafe
+-vino
+-cerveza
+
