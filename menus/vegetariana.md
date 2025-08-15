@@ -18,3 +18,6 @@ La comida vegetariana se define por la exclusión de carne, aves de corral y pes
 -MARGARITA DE NARANJA Y GINSENG
 -PONCHE DE HIBISCO Y JENGIBRE
 -MARGARITA DE GRANADA
+
+##Consejos
+Las dietas vegetarianas, si no se planifican adecuadamente, pueden llevar a deficiencias nutricionales. Es crucial asegurar una ingesta suficiente de proteínas, hierro, calcio, zinc, vitamina B12 y vitamina D.
