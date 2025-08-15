@@ -12,3 +12,8 @@ La comida china es diversa y rica, conocida por su equilibrio de sabores, uso de
 -dumplings  
 -jiaozi. 
 
+##Bebidas 
+-té verde 
+-té de jazmín 
+-oolong 
+-vino blanco seco como Chardonnay
