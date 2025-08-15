@@ -10,3 +10,11 @@ La comida vegetariana se define por la exclusión de carne, aves de corral y pes
 -Legumbres.
 -Semillas.
 -Nueces.
+
+##Bebidas
+-SMOOTHIE DE PIÑA COLADA
+-SMOOTHIE DE ZANAHORIA
+-AGUA DE CHÍA Y LIMÓN
+-MARGARITA DE NARANJA Y GINSENG
+-PONCHE DE HIBISCO Y JENGIBRE
+-MARGARITA DE GRANADA
