@@ -15,3 +15,6 @@ La gastronomía japonesa se caracteriza por su sencillez, elegancia y uso de ing
 -Sake
 -Shoshu
 -Umeshu
+
+##Consejos
+Al consumir comida japonesa, es importante tener en cuenta ciertas precauciones para disfrutar de una experiencia segura y respetuosa.
