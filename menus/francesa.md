@@ -19,3 +19,5 @@ La gastronomía francesa se caracteriza por su sofisticación, refinamiento y un
 -vino
 -cerveza
 
+##Consejos
+es importante considerar la moderación en el consumo de grasas y sal, así como la importancia de la calidad de los ingredientes.
