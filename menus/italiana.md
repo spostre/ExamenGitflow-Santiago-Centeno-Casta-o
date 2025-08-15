@@ -31,3 +31,6 @@ La comida italiana se caracteriza por su simplicidad, uso de ingredientes fresco
 -Descubre los nuevos platos de Antica Roma
 -¿Cómo se celebra San Valentín en Italia?
 -Los tipos de pasta de Antica Roma
+
+##Consejos
+es crucial usar ingredientes frescos y de alta calidad, como aceite de oliva, tomates, queso y pasta fresca. Cocinar pasta al dente, mezclarla en la salsa y no agregar aceite al agua de cocción son técnicas clave.
