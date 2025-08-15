@@ -8,3 +8,10 @@ Un postre es un plato dulce o salado que se sirve al final de una comida, aunque
 -pasteles
 -helados
 -bombones
+
+##Bebidas
+-vino
+-champaña
+-aromatica
+-cafe
+
